@@ -1,0 +1,48 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-width: 60rem;
+    height: auto;
+    padding: 4rem 8rem;
+    background-color: var(--primary-color);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  }
+  h1{
+    margin: 20px;
+  }
+  h2{
+    margin: 16px;
+  }
+  .container ul li{
+    list-style-type:none;
+    height: 30px;
+    width: 400px;
+    border: 1px solid;
+    padding: 2rem 4rem;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    border-radius: 1rem;
+    cursor: pointer;
+  }
+  .container ul li:hover{
+    transform: scale(1.03);
+  }
+  .btn{
+    border: none;
+    background-color: var(--secondary-color);
+    margin-top: 1.5rem;
+    color: var(--primary-color);
+  }
+  .btn:hover{
+    transform: scale(1.03);
+  }
+  .questionsLeft{
+    margin-top: 1rem;
+  }
+  .questionsLeft span{
+    color: var(--secondary-color);
+    font-weight: 700;
+  }

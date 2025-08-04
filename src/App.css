@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+*, *::before, *::after{ 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+:root{
+  --base-font-size: 62.5%;
+  --primary-font-size: 1.6rem;
+  --primary-color: #f1f3f5;
+  --secondary-color: #AA6800;
+  --accent-color: #38393B;
+  --tertiary-color: #C6D9EB;
+}
+html{
+  font-size: var(--base-font-size);
+}
+
+body{
+  font-family: "Kumbh Sans", "helvetica", sans-serif;
+  font-size: var(--primary-font-size);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}

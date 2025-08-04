@@ -1,0 +1,94 @@
+{
+    "questions": [
+      {
+        "question": "What is the full form of HTML?",
+        "option1": "Hyper Text Makeup Language",
+        "option2": "Hyper Text Manual language",
+        "option3": "Hyper Text Music Language",
+        "option4": "Hyper Text Markup Language",
+        "option5": "Hyper Text Member Language",
+        "correctAnswer": 4
+      },
+      {
+        "question": "What does CSS stand for?",
+        "option1": "Computer Style Sheet",
+        "option2": "Cascading Style Sheets",
+        "option3": "Colorful Style Sheet",
+        "option4": "Creative Style Sheet",
+        "option5": "Custom Style Sheet",
+        "correctAnswer": 2
+      },
+      {
+        "question": "Which HTML tag is used for inserting an image?",
+        "option1": "<image>",
+        "option2": "<img>",
+        "option3": "<src>",
+        "option4": "<picture>",
+        "option5": "<media>",
+        "correctAnswer": 2
+      },
+      {
+        "question": "Which property is used to change text color in CSS?",
+        "option1": "font-color",
+        "option2": "text-color",
+        "option3": "color",
+        "option4": "textStyle",
+        "option5": "fontStyle",
+        "correctAnswer": 3
+      },
+      {
+        "question": "Which tag is used for creating a hyperlink in HTML?",
+        "option1": "<link>",
+        "option2": "<a>",
+        "option3": "<href>",
+        "option4": "<hyper>",
+        "option5": "<url>",
+        "correctAnswer": 2
+      },
+      {
+        "question": "How do you write a comment in CSS?",
+        "option1": "// comment",
+        "option2": "# comment",
+        "option3": "<!-- comment -->",
+        "option4": "/* comment */",
+        "option5": "** comment **",
+        "correctAnswer": 4
+      },
+      {
+        "question": "Which attribute is used in HTML to provide an alternate text for an image?",
+        "option1": "title",
+        "option2": "alt",
+        "option3": "src",
+        "option4": "name",
+        "option5": "href",
+        "correctAnswer": 2
+      },
+      {
+        "question": "What does JavaScript mainly add to web pages?",
+        "option1": "Structure",
+        "option2": "Styling",
+        "option3": "Database Connection",
+        "option4": "Interactivity",
+        "option5": "Speed",
+        "correctAnswer": 4
+      },
+      {
+        "question": "Which HTML tag is used to define a table row?",
+        "option1": "<td>",
+        "option2": "<th>",
+        "option3": "<tr>",
+        "option4": "<table>",
+        "option5": "<row>",
+        "correctAnswer": 3
+      },
+      {
+        "question": "Which CSS property is used to set background color?",
+        "option1": "color",
+        "option2": "bgcolor",
+        "option3": "backgroundColor",
+        "option4": "background-color",
+        "option5": "bg-color",
+        "correctAnswer": 4
+      }
+    ]
+}
